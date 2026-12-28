@@ -1,0 +1,6 @@
+{
+  "name": "Serra GT",
+  "description": "Jogo de corrida 3D arcade com três circuitos, carros esportivos, drift, turbo e rivais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
